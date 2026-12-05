@@ -538,7 +538,7 @@ eas build --profile development-device --platform ios       # iOS（登録済み
 eas build --profile development-device --platform android   # Android（APK）
 ```
 
-2. 完了後に出るビルドページ（`https://expo.dev/accounts/yoshiydp/projects/mobile/builds/<build ID>`）を端末で開き、**Install** をタップする
+2. 完了後に出るビルドページ（`https://expo.dev/accounts/flexq-studio/projects/mobile/builds/<build ID>`）を端末で開き、**Install** をタップする
    - iOS: Safari で開く。端末が未登録なら先に `eas device:create`
    - Android: ブラウザで APK をダウンロードしてインストール（「提供元不明のアプリ」の許可を求められたら許可）。
      署名が違うと上書きできないため、既存の FlexQ Dev を先にアンインストールする
@@ -1227,7 +1227,7 @@ develop への PR 作成まで含めてまとめて行う場合は `/task-done T
 
 ```
 /notion TASK-X に PR URL を登録して
-https://github.com/yoshiydp/flexq-mobile/pull/XX
+https://github.com/sugiyama-toshiharu/flexq-mobile/pull/XX
 ```
 
 #### ページ内容の追記・更新
