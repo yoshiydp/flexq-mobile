@@ -226,7 +226,7 @@ SignIn / Register 画面の Apple ボタン（AppleSignInButton・OS 標準の�
 | パラメータ | 既定値 | 内容 |
 |-----------|-------|------|
 | `AppleBundleIds` | `com.yoshiydp.lyricsapp,com.yoshiydp.lyricsapp.dev` | identityToken の `aud` として受け付けるバンドル ID |
-| `AppleTeamId` | `GSAWY4TUK9` | client_secret の署名に使うチーム ID |
+| `AppleTeamId` | `26G8U8BH3V` | client_secret の署名に使うチーム ID（アプリを持っている運営者のチーム。開発ビルドの `.dev` は開発者のチーム `GSAWY4TUK9` に残しているため、dev スタック `lyrics-dev-api` は `GSAWY4TUK9` と開発者のチームの鍵のまま） |
 | `AppleKeyId` | 空 | 「Sign in with Apple」用の鍵（.p8）の Key ID |
 | `ApplePrivateKey` | 空（NoEcho） | .p8 の中身。改行は `\n` で 1 行にする |
 
@@ -474,7 +474,7 @@ eas build --profile development-device --platform ios
 ```
 
 - ビルド完了後に出る URL を端末で開いてインストールする（Android は Play を経由しない・iOS は TestFlight 不要）
-- 登録済み端末は `eas device:list --apple-team-id GSAWY4TUK9` で確認できる
+- 登録済み端末は `eas device:list --apple-team-id GSAWY4TUK9` で確認できる（開発ビルドの `com.yoshiydp.lyricsapp.dev` は開発者のチームに残している）
 - [Expo Orbit](https://docs.expo.dev/build/orbit/)（macOS アプリ）を使うと、EAS のビルドをワンクリックで
   シミュレーター・実機にインストールできる（任意）
 
@@ -710,9 +710,10 @@ corepack prepare yarn@4.12.0 --activate
 
 **Apple Developer アカウント要件**
 - Apple Developer Program（年間 $99）への登録が必要
-- チーム ID: `GSAWY4TUK9`（Yoshihisa Watanabe Individual）
+- チーム ID: `26G8U8BH3V`（運営者の個人登録。2026-12-04 に開発者のチーム `GSAWY4TUK9` からアプリを譲渡）。開発ビルドの `com.yoshiydp.lyricsapp.dev` は開発者のチームに残している
 - Bundle ID: `com.yoshiydp.lyricsapp`
 - EAS ビルド実行時に Apple ID でログインする（セッションは自動キャッシュされる）
+- 譲渡後の最初の `staging` / `production` ビルドでは、Apple ID でログインして運営者のチームを選び、App Store 用の配布証明書とプロビジョニングプロファイルを作り直す（EAS に登録済みのものは旧チーム `GSAWY4TUK9` のもの）
 
 ---
 
