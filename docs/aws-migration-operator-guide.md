@@ -122,7 +122,7 @@ gh auth login
 
 ```bash
 cd ~
-gh repo clone yoshiydp/flexq-mobile
+gh repo clone sugiyama-toshiharu/flexq-mobile
 ```
 
 ホームフォルダに `flexq-mobile` フォルダができれば完了です。

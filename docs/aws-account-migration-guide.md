@@ -97,7 +97,7 @@ feature/TASK-X ──PR──▶ dev ────────────▶ EAS
 
 | 渡すもの | 準備方法 |
 |---|---|
-| GitHub リポジトリへの招待 | 運営者のユーザー名を聞いて `yoshiydp/flexq-mobile` に Read 権限で招待 |
+| GitHub リポジトリへの招待 | 運営者のユーザー名を聞いて `yoshiydp/flexq-mobile` に Read 権限で招待（2026-12-05 にリポジトリごと運営者の `sugiyama-toshiharu/flexq-mobile` へ移管済み） |
 | 旧環境の移行用読み取りアクセスキー | 現行アカウントに読み取り専用 IAM ユーザー(例: `migration-reader`、`ReadOnlyAccess` ポリシー)を新規作成してキーを発行(移行完了後に削除するため専用ユーザーにする) |
 | JWT シークレット × 2 | stg / prod とも `openssl rand -base64 32` で新規生成(第 I 部 2 で新規発行と決定済み) |
 | メール送信元アドレス | 現行 SES と同じアドレスを指定(検証メールのリンクは開発者がクリック) |
@@ -193,6 +193,8 @@ staging / production ビルドプロファイルに URL を明示して防ぐ:
 - `CLAUDE.md`・`AGENTS.md`・`.claude/commands/`(task-parallel / task-done / deploy-api-staging)の
   PR URL 例と worktree パス(`../flexq-mobile-worktrees/`)を更新
 - 本書・別冊(運営者向け手順書)の `gh repo clone yoshiydp/flexq-mobile` 記載を更新
+
+> **2026-12-05 追記:** リポジトリは運営者の GitHub アカウントへ移管した（Transfer）。現在の場所は `sugiyama-toshiharu/flexq-mobile`、remote URL は `git@github.com:sugiyama-toshiharu/flexq-mobile.git`。上の 2 項目は 7/31 時点の記録。
 
 ### 引き続き注意すること
 
