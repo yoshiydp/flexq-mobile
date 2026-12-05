@@ -37,7 +37,7 @@ Parameters:
       second one is the development build variant)
   AppleTeamId:
     Type: String
-    Default: "GSAWY4TUK9"
+    Default: "26G8U8BH3V"
     Description: Apple Developer team ID used to sign the Sign in with Apple client secret
   AppleKeyId:
     Type: String

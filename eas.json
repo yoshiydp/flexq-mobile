@@ -62,9 +62,8 @@
   "submit": {
     "staging": {
       "ios": {
-        "appleId": "yoshiydp@icloud.com",
         "ascAppId": "6762039606",
-        "appleTeamId": "GSAWY4TUK9"
+        "appleTeamId": "26G8U8BH3V"
       },
       "android": {
         "serviceAccountKeyPath": "./credentials/google-play-service-account.json",
@@ -73,9 +72,8 @@
     },
     "production": {
       "ios": {
-        "appleId": "yoshiydp@icloud.com",
         "ascAppId": "6762039606",
-        "appleTeamId": "GSAWY4TUK9"
+        "appleTeamId": "26G8U8BH3V"
       },
       "android": {
         "serviceAccountKeyPath": "./credentials/google-play-service-account.json",
