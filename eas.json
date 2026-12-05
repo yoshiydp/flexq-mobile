@@ -62,7 +62,6 @@
   "submit": {
     "staging": {
       "ios": {
-        "appleId": "yoshiydp@icloud.com",
         "ascAppId": "6762039606",
         "appleTeamId": "26G8U8BH3V"
       },
@@ -73,7 +72,6 @@
     },
     "production": {
       "ios": {
-        "appleId": "yoshiydp@icloud.com",
         "ascAppId": "6762039606",
         "appleTeamId": "26G8U8BH3V"
       },
