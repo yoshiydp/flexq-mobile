@@ -2,6 +2,7 @@
   "expo": {
     "name": "FlexQ",
     "slug": "mobile",
+    "owner": "flexq-studio",
     "version": "1.0.2",
     "orientation": "portrait",
     "icon": "./src/assets/images/icon.png",
